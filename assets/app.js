@@ -6,6 +6,7 @@
   const modalTitle = document.getElementById("modal-title");
   const modalVideo = document.getElementById("modal-video");
   const modalList = document.getElementById("modal-points");
+  const modalVisit = document.getElementById("modal-visit");
   const statCount = document.getElementById("stat-count");
   const statCats = document.getElementById("stat-cats");
 
@@ -55,7 +56,7 @@
       .map((p) => {
         const dur = durations[p.id] ? fmtDuration(durations[p.id]) : "";
         return `
-        <article class="card glass" data-id="${p.id}" role="button" tabindex="0">
+        <article class="card glass" data-id="${p.id}" tabindex="0">
           <div class="card-thumb">
             <img src="${posterUrl(p.id)}" alt="${p.name} 界面截图" loading="lazy" />
             <div class="play-badge" aria-hidden="true">
@@ -67,6 +68,7 @@
             <span class="tag">${p.category}</span>
             <h3>${p.name}</h3>
             <p>${p.tagline}</p>
+            ${p.url ? `<a class="visit-btn" href="${p.url}" target="_blank" rel="noopener noreferrer">访问网站 ↗</a>` : ""}
           </div>
         </article>`;
       })
@@ -74,8 +76,12 @@
 
     grid.querySelectorAll(".card").forEach((card) => {
       const open = () => openModal(card.dataset.id);
-      card.addEventListener("click", open);
+      card.addEventListener("click", (e) => {
+        if (e.target.closest(".visit-btn")) return;
+        open();
+      });
       card.addEventListener("keydown", (e) => {
+        if (e.target.closest(".visit-btn")) return;
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
           open();
@@ -89,6 +95,13 @@
     if (!p) return;
     modalTitle.textContent = p.name;
     modalList.innerHTML = p.points.map((t) => `<li>${t}</li>`).join("");
+    if (p.url) {
+      modalVisit.href = p.url;
+      modalVisit.hidden = false;
+    } else {
+      modalVisit.removeAttribute("href");
+      modalVisit.hidden = true;
+    }
     const src = videoUrl(p.id);
     modalVideo.src = src;
     modalVideo.poster = posterUrl(p.id);

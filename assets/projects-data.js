@@ -25,6 +25,7 @@ window.PORTFOLIO = {
     ECFO: 290,
     "partner-os": 74,
     "finance-lease": 125,
+    wasmux: 124,
   },
   projects: [
     {
@@ -33,6 +34,7 @@ window.PORTFOLIO = {
       category: "AI 工具",
       tagline: "短视频拆解、换货复刻与试钩子",
       points: ["三步工作台：看懂结构 / 换货复刻 / 试钩子", "9:16 跨境带货场景案例库", "按镜计费与订阅商业化"],
+      url: "https://swjzlcqpbooh.sealosbja.site/",
     },
     {
       id: "wordt",
@@ -47,6 +49,7 @@ window.PORTFOLIO = {
       category: "教育学习",
       tagline: "场景化英语学习与间隔重复",
       points: ["10+ 生活场景高频词表", "艾宾浩斯复习提醒与 AI 辅助练习", "NextAuth 安全认证与响应式双端"],
+      url: "https://eerglzgjgsfh.sealosbja.site/",
     },
     {
       id: "gangduoduo-jobs",
@@ -54,6 +57,7 @@ window.PORTFOLIO = {
       category: "招聘求职",
       tagline: "校招 / 实习 / 面经 / 资料一站式聚合",
       points: ["多栏目信息流与榜单", "大厂面经与内推码入口", "面向应届生与校招人群的信息架构"],
+      url: "https://jckzfhknguti.sealosbja.site/",
     },
     {
       id: "TEAO",
@@ -61,6 +65,7 @@ window.PORTFOLIO = {
       category: "教育学习",
       tagline: "深色主题学习 / 复习 / 个人中心",
       points: ["侧边栏学习动线", "注册登录与账户体系", "渐变主按钮与玻璃拟态卡片"],
+      url: "https://toen-speak.vercel.app/",
     },
     {
       id: "research-projects",
@@ -75,6 +80,7 @@ window.PORTFOLIO = {
       category: "招聘求职",
       tagline: "校园招聘信息管理 SaaS 营销站",
       points: ["深色科技风品牌落地页", "招聘管理 / 智能筛选 / 数据统计", "试用与代理合作转化路径"],
+      url: "https://gddaccn.vercel.app/",
     },
     {
       id: "xianda-fresh",
@@ -82,6 +88,7 @@ window.PORTFOLIO = {
       category: "电商零售",
       tagline: "生鲜 SKU、订单与供应商管理台",
       points: ["商品 CRUD、分类与库存状态", "Excel 导入导出与多维筛选", "满减、推广员、提现审核等业务模块"],
+      url: "https://fresh-dash-two.vercel.app/",
     },
     {
       id: "youxiaozhi-equipment",
@@ -90,8 +97,6 @@ window.PORTFOLIO = {
       tagline: "工业闲置装备租赁与变现",
       points: ["轻松变现 / 全程托管 / 透明结算", "四步合作流程与认证上架", "B2B 深色官网与信任背书设计"],
     },
-    
-    
     {
       id: "ECFO",
       name: "ECFO-Ledger · 财务中台",
@@ -119,6 +124,7 @@ window.PORTFOLIO = {
       category: "企业服务",
       tagline: "工控自动化产品销售与维修服务",
       points: ["PLC / 变频器 / 伺服等业务展示", "电柜定制与自主创新产品线", "传统企业站多栏目信息结构"],
+      url: "https://haowv.cn/",
     },
     {
       id: "cyac",
@@ -126,6 +132,7 @@ window.PORTFOLIO = {
       category: "AI 工具",
       tagline: "Ollama 生态终端优先编程入口",
       points: ["解释 / 重构 / 生成 / 搜索 / 测试", "可脚本、可管道、本地隐私", "科幻风产品站与一键下载"],
+      url: "https://cy-ac-cn-git-main-jianghuizhongs-projects-1a868e03.vercel.app/",
     },
     {
       id: "Codej",
@@ -133,6 +140,15 @@ window.PORTFOLIO = {
       category: "AI 工具",
       tagline: "终端意象的 AI 模型路由控制台",
       points: ["语音 / 图像 / 视频多模态节点", "命令行交互与账号体系", "聚合平台定位与控制台入口"],
+      url: "https://jcode-theta.vercel.app/",
+    },
+    {
+      id: "wasmux",
+      name: "WasmUX · 下一代微前端框架",
+      category: "开发工具",
+      tagline: "基于 WebAssembly 的高性能虚拟 DOM Diff 引擎",
+      points: ["WebAssembly 驱动 Diff，万级节点渲染 ≤100ms", "Vue 模板 + React JSX 双语法支持", "微前端架构：路由隔离、通信加密与沙箱安全"],
+      url: "https://wasmux-cn.vercel.app/",
     },
     {
       id: "Uskill",
@@ -140,6 +156,7 @@ window.PORTFOLIO = {
       category: "AI 工具",
       tagline: "Agent / Cursor / Claude 技能模板市场",
       points: ["技能卡片检索与标签体系", "CI/CD、Integration、API 等主题模板", "深色仪表板式内容浏览"],
+      url: "https://jckzfhknguti.sealosbja.site/",
     },
     
   ],
