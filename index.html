@@ -6,9 +6,9 @@
     <title>姜惠忠 · 全作品作品集</title>
     <meta
       name="description"
-      content="姜惠忠 — 产品开发工程师。16 个 Web 与产品录屏作品。"
+      content="姜惠忠 — 产品开发工程师。17 个 Web 与产品作品。"
     />
-    <link rel="stylesheet" href="assets/styles.css?v=5" />
+    <link rel="stylesheet" href="assets/styles.css?v=20" />
   </head>
   <body>
     <div class="bg-wrap" aria-hidden="true">
@@ -90,48 +90,84 @@
       <div class="noise"></div>
     </div>
 
-    <div class="shell">
-      <header class="site-header glass">
-        <div class="logo">PORTFOLIO · 全作品</div>
-        <nav>
+    <header class="site-header glass">
+      <div class="header-inner">
+        <a class="logo" href="#profile" aria-label="返回简介">
+          <svg class="logo-mark" viewBox="0 0 28 28" aria-hidden="true">
+            <defs>
+              <linearGradient id="logo-mark-gradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#67e8f9" />
+                <stop offset="55%" stop-color="#818cf8" />
+                <stop offset="100%" stop-color="#c084fc" />
+              </linearGradient>
+            </defs>
+            <rect x="1.5" y="1.5" width="25" height="25" rx="8" fill="rgba(129,140,248,0.14)" stroke="url(#logo-mark-gradient)" stroke-width="1.4" />
+            <path d="M11.5 9.2v9.6l7.4-4.8z" fill="url(#logo-mark-gradient)" />
+          </svg>
+          <span class="logo-text">PORTFOLIO <span class="logo-dot">·</span> 全作品</span>
+        </a>
+        <nav aria-label="页面导航">
           <a href="#profile">简介</a>
           <a href="#project-grid">作品</a>
           <a href="#filters">筛选</a>
         </nav>
-      </header>
+      </div>
+    </header>
 
-      <section id="profile" class="profile glass" aria-label="个人简介"></section>
+    <div class="shell">
+      <section class="intro-panel glass" aria-label="个人简介与作品展示">
+        <section id="profile" class="profile" aria-label="个人简介"></section>
 
-      <section class="hero glass">
-        <h1>Web 与产品全作品展示</h1>
-        <p>
-          覆盖招聘、电商、教育、科研、金融科技、企业与 AI 工具 — 点击卡片即可播放内嵌演示视频。
-        </p>
-        <div class="stats">
-          <div class="stat">
-            <strong id="stat-count">16</strong>
-            <span>录屏作品</span>
+        <section class="hero">
+          <div class="hero-art hero-art-left" id="hero-art-left" aria-hidden="true"></div>
+          <div class="hero-content">
+            <h1>Web 与产品全作品展示</h1>
+            <p class="hero-lead">
+              覆盖招聘、电商、教育、科研、金融科技、<span class="nowrap">企业与 AI 工具</span> — 只展示拥有自主源代码的作品。
+            </p>
+            <div class="stats">
+              <div class="stat">
+                <strong id="stat-count">17</strong>
+                <span>未开源作品</span>
+              </div>
+              <div class="stat">
+                <strong id="stat-cats">8</strong>
+                <span>业务赛道</span>
+              </div>
+              <div class="stat">
+                <strong>MP4</strong>
+                <span>网页优化版</span>
+              </div>
+            </div>
           </div>
-          <div class="stat">
-            <strong id="stat-cats">7</strong>
-            <span>业务赛道</span>
-          </div>
-          <div class="stat">
-            <strong>MP4</strong>
-            <span>网页优化版</span>
-          </div>
-        </div>
+          <div class="hero-art hero-art-right" id="hero-art-right" aria-hidden="true"></div>
+        </section>
       </section>
 
       <div id="filters" class="filters" aria-label="按赛道筛选"></div>
 
       <section id="project-grid" class="grid" aria-label="作品列表"></section>
 
-      <footer class="site-footer">
-        <p>视频目录：<code>mp4/web/</code>（网页播放）</p>
-        <p>建议本地预览：<code>cd portfolio-site &amp;&amp; npx serve .</code></p>
-      </footer>
     </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-copy">
+          <span>© 2026 CODEJ</span>
+          <span class="footer-sep">·</span>
+          <a href="https://codej.cn" target="_blank" rel="noopener noreferrer">codej.cn</a>
+          <span class="footer-sep">·</span>
+          <a class="footer-icp" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">ICP备案/许可证号：沪ICP备2026025735号</a>
+        </p>
+        <p class="footer-ai">
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="13" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" />
+            <path d="M5 11l3-6 3 6M6.1 8.8h3.8" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>一直前进的产品开发工程师</span>
+        </p>
+      </div>
+    </footer>
 
     <div id="video-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <div class="modal-panel glass">
@@ -145,7 +181,7 @@
       </div>
     </div>
 
-    <script src="assets/projects-data.js?v=7"></script>
-    <script src="assets/app.js?v=7"></script>
+    <script src="assets/projects-data.js?v=8"></script>
+    <script src="assets/app.js?v=13"></script>
   </body>
 </html>

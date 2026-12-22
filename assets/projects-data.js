@@ -8,6 +8,30 @@ window.PORTFOLIO = {
     availability: "",
     phone: "18701745572",
   },
+  // 首页 SVG 插图。enabled 控制是否显示，variant 选择插图样式。
+  illustrations: {
+    profile: {
+      enabled: true,
+      variant: "interface-stack",
+      accent: "#22d3ee",
+      secondary: "#818cf8",
+      tertiary: "#c084fc",
+    },
+    heroLeft: {
+      enabled: true,
+      variant: "showcase-windows",
+      accent: "#67e8f9",
+      secondary: "#818cf8",
+      tertiary: "#c084fc",
+    },
+    heroRight: {
+      enabled: true,
+      variant: "showcase-orbit",
+      accent: "#22d3ee",
+      secondary: "#a78bfa",
+      tertiary: "#c084fc",
+    },
+  },
   durations: {
     "gangduoduo-jobs": 299,
     "gangduoduo-site": 172,
