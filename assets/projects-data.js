@@ -28,11 +28,46 @@ window.PORTFOLIO = {
   },
   projects: [
     {
+      id: "cutmap",
+      name: "切镜图 · 带货镜图",
+      category: "AI 工具",
+      tagline: "短视频拆解、换货复刻与试钩子",
+      points: ["三步工作台：看懂结构 / 换货复刻 / 试钩子", "9:16 跨境带货场景案例库", "按镜计费与订阅商业化"],
+    },
+    {
+      id: "wordt",
+      name: "Wordt · 词链贯通",
+      category: "教育学习",
+      tagline: "Neo4j 语义网驱动的词汇学习链",
+      points: ["起词 → 读网 → 漫游 → 巩固 → 入库闭环", "1120 词条与主题簇图谱", "复习队列与云端进度同步"],
+    },
+    {
+      id: "ToenSpeak",
+      name: "ToenSpeak · 口语学习",
+      category: "教育学习",
+      tagline: "场景化英语学习与间隔重复",
+      points: ["10+ 生活场景高频词表", "艾宾浩斯复习提醒与 AI 辅助练习", "NextAuth 安全认证与响应式双端"],
+    },
+    {
       id: "gangduoduo-jobs",
       name: "岗多多 · 求职内容站",
       category: "招聘求职",
       tagline: "校招 / 实习 / 面经 / 资料一站式聚合",
       points: ["多栏目信息流与榜单", "大厂面经与内推码入口", "面向应届生与校招人群的信息架构"],
+    },
+    {
+      id: "TEAO",
+      name: "TEAO · 学习应用",
+      category: "教育学习",
+      tagline: "深色主题学习 / 复习 / 个人中心",
+      points: ["侧边栏学习动线", "注册登录与账户体系", "渐变主按钮与玻璃拟态卡片"],
+    },
+    {
+      id: "research-projects",
+      name: "科研项目管理仪表盘",
+      category: "政企科研",
+      tagline: "指南、申报、计划书与成果全链路",
+      points: ["项目库 / 申报 / 考核 / 专家管理", "多维度统计图表看板", "科研管理部门后台信息架构"],
     },
     {
       id: "gangduoduo-site",
@@ -55,34 +90,8 @@ window.PORTFOLIO = {
       tagline: "工业闲置装备租赁与变现",
       points: ["轻松变现 / 全程托管 / 透明结算", "四步合作流程与认证上架", "B2B 深色官网与信任背书设计"],
     },
-    {
-      id: "wordt",
-      name: "Wordt · 词链贯通",
-      category: "教育学习",
-      tagline: "Neo4j 语义网驱动的词汇学习链",
-      points: ["起词 → 读网 → 漫游 → 巩固 → 入库闭环", "1120 词条与主题簇图谱", "复习队列与云端进度同步"],
-    },
-    {
-      id: "ToenSpeak",
-      name: "ToenSpeak · 口语学习",
-      category: "教育学习",
-      tagline: "场景化英语学习与间隔重复",
-      points: ["10+ 生活场景高频词表", "艾宾浩斯复习提醒与 AI 辅助练习", "NextAuth 安全认证与响应式双端"],
-    },
-    {
-      id: "TEAO",
-      name: "TEAO · 学习应用",
-      category: "教育学习",
-      tagline: "深色主题学习 / 复习 / 个人中心",
-      points: ["侧边栏学习动线", "注册登录与账户体系", "渐变主按钮与玻璃拟态卡片"],
-    },
-    {
-      id: "research-projects",
-      name: "科研项目管理仪表盘",
-      category: "政企科研",
-      tagline: "指南、申报、计划书与成果全链路",
-      points: ["项目库 / 申报 / 考核 / 专家管理", "多维度统计图表看板", "科研管理部门后台信息架构"],
-    },
+    
+    
     {
       id: "ECFO",
       name: "ECFO-Ledger · 财务中台",
@@ -132,12 +141,6 @@ window.PORTFOLIO = {
       tagline: "Agent / Cursor / Claude 技能模板市场",
       points: ["技能卡片检索与标签体系", "CI/CD、Integration、API 等主题模板", "深色仪表板式内容浏览"],
     },
-    {
-      id: "cutmap",
-      name: "切镜图 · 带货镜图",
-      category: "AI 工具",
-      tagline: "短视频拆解、换货复刻与试钩子",
-      points: ["三步工作台：看懂结构 / 换货复刻 / 试钩子", "9:16 跨境带货场景案例库", "按镜计费与订阅商业化"],
-    },
+    
   ],
 };
